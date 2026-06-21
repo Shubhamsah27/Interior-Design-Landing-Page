@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Aurum Spaces — Luxury Interior Design Studio
 
-## Getting Started
+An interactive, high-fidelity luxury interior design landing page featuring advanced scroll-driven animations, 3D room materialisation pipeline, responsive HTML5 video portals, and premium micro-interactions.
 
-First, run the development server:
+Live Demo: [https://main.d3tsvxzs0a7a5s.amplifyapp.com/](https://main.d3tsvxzs0a7a5s.amplifyapp.com/)
 
+---
+
+## 🛠️ Tech Stack & Architecture
+
+- **Framework**: [Next.js](https://nextjs.org/) (App Router & React 19)
+- **3D Engine**: [Three.js](https://threejs.org/) (WebGL renderer managing custom lighting, procedural furniture building, and shadow maps)
+- **Animation Suite**: [GSAP (GreenSock)](https://gsap.com/) & **ScrollTrigger** (orchestrating smooth section transitions, horizontal scrolling, and wireframe-to-reality blending)
+- **Styling**: Tailwind CSS & Custom CSS Variables (supporting HSL gold, void, surface, and champagne palettes)
+- **Media**: Optimized H.264 MP4 video streams configured with mobile fallback poster states for seamless, hardware-accelerated video portal transitions.
+
+---
+
+## ✨ Features
+
+1. **3D Materialisation Scene**: A scroll-driven WebGL experience showing a wireframe design assemble and materialize into a fully textured and lit luxury living room in real-time.
+2. **Process Moodboard Journey**: A horizontal timeline detailing the four stages of design (*Listen, Envision, Craft, Inhabit*) accompanied by staggered desaturated gold-sepia moodboards.
+3. **Interactive Portfolio Portal**: A grid of projects featuring 3D tilt interactions on cursor hover, zooming in to trigger responsive, high-performance HTML5 project video tours.
+4. **Client Voices & Services**: Fully customized 3D tilt standpoint cards with gold borders and double inset lines.
+5. **Custom Cursor**: Custom mouse tracking cursor matching the obsidian/gold luxury aesthetic.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18.x or later)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Shubhamsah27/Interior-Design-Landing-Page.git
+   cd Interior-Design-Landing-Page
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) to view it locally.
+
+### Production Build
+
+To compile a production-ready optimized build:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm run start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## ☁️ Deployment on AWS Amplify
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The project is configured for one-click hosting on **AWS Amplify**:
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Connect your fork of this GitHub repository to AWS Amplify.
+2. The platform will automatically detect Next.js settings and trigger build pipelines on every `git push` to `main`.
+3. Edge delivery is managed globally via Amazon CloudFront CDN, ensuring instant load times.

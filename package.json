@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "echo 'No tests currently configured.' && exit 0"
   },
   "dependencies": {
     "@babylonjs/core": "^9.13.0",

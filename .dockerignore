@@ -1,0 +1,13 @@
+Dockerfile
+.dockerignore
+node_modules
+npm-debug.log
+README.md
+.next
+.git
+.github
+.playwright-mcp
+AGENTS.md
+CLAUDE.md
+Interior Design images
+Meeting_Insights_June20_2026.docx

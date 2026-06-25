@@ -14,5 +14,6 @@ jobs:
     with:
       app_name: interior-design-landing-page
       render_url: https://interior-design-landing-page.onrender.com
+      health_path: '/'
     secrets:
       RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
